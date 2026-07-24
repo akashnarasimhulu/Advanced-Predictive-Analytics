@@ -1,0 +1,27 @@
+{
+  "student_name": "IZHAR",
+  "reg_no": "t23MID0411",
+  "random_seed": 42,
+  "dataset_A": {
+    "name": "UCI Real Estate Valuation",
+    "target": "PriceUnitArea (10,000 NTD / Ping)",
+    "rows_total": 414,
+    "train_rows": 331,
+    "test_rows": 83,
+    "best_model_by_test_rmse": "Random Forest"
+  },
+  "dataset_B": {
+    "name": "King County House Sales",
+    "target": "Price (USD, individual sale price)",
+    "rows_total": 21613,
+    "train_rows": 17290,
+    "test_rows": 4323,
+    "best_model_by_test_rmse": "Random Forest"
+  },
+  "selected_final_model": "Tuned Ridge Regression on Dataset B (see Section 20 for justification)",
+  "best_ridge_alpha_dataset_A": 10.0,
+  "best_ridge_alpha_dataset_B": 0.1,
+  "sklearn_version": "1.8.0",
+  "pandas_version": "3.0.2",
+  "python_version": "3.11.9"
+}
